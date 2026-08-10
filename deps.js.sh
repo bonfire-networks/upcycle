@@ -1,4 +1,4 @@
-#!/bin/bash 
+#!/usr/bin/env bash
 
 # any extensions/deps with a package.json in their /assets directory
 DEPS='iconify_ex bonfire_ui_common bonfire_editor_milkdown bonfire_geolocate'
